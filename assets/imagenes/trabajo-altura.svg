@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9f4fb" />
+      <stop offset="100%" stop-color="#d6eaf6" />
+    </linearGradient>
+    <linearGradient id="platform" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c4dfea" />
+      <stop offset="100%" stop-color="#a0c2d8" />
+    </linearGradient>
+    <linearGradient id="platform2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d1c1" />
+      <stop offset="100%" stop-color="#e0ad97" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="420" rx="24" fill="url(#bg)" />
+
+  <g transform="translate(40 60)">
+    <rect x="0" y="40" width="245" height="220" rx="16" fill="url(#platform)" />
+    <path d="M0 40 L245 40 L245 50 L0 50 Z" fill="#7aa7c1" />
+    <path d="M30 56 L30 220 M215 56 L215 220" stroke="#5f7f97" stroke-width="8" />
+    <path d="M30 56 L215 56" stroke="#5f7f97" stroke-width="8" />
+    <path d="M80 140 L170 140 L170 150 L80 150 Z" fill="#d0eaf6" />
+    <circle cx="120" cy="78" r="22" fill="#f5d3a0" />
+    <path d="M120 100 L120 180" stroke="#2d3d4f" stroke-width="12" stroke-linecap="round" />
+    <path d="M120 180 L100 230 L110 238 L120 215 L130 238 L140 230 Z" fill="#2d3d4f" />
+    <path d="M120 120 L100 150" stroke="#2d3d4f" stroke-width="10" stroke-linecap="round" />
+    <path d="M120 120 L140 150" stroke="#2d3d4f" stroke-width="10" stroke-linecap="round" />
+    <path d="M100 78 C100 68 110 60 120 60 C130 60 140 68 140 78" fill="#3a5a74" />
+    <path d="M120 78 L120 140" stroke="#f7b24f" stroke-width="8" />
+    <path d="M120 140 L90 180" stroke="#f7b24f" stroke-width="8" />
+    <path d="M120 140 L150 180" stroke="#f7b24f" stroke-width="8" />
+    <path d="M120 100 C112 120 108 135 110 160" stroke="#f7b24f" stroke-width="8" fill="none" />
+    <circle cx="104" cy="182" r="5" fill="#f7b24f" />
+    <circle cx="136" cy="182" r="5" fill="#f7b24f" />
+  </g>
+
+  <g transform="translate(320 40)">
+    <rect x="20" y="80" width="240" height="180" rx="18" fill="url(#platform2)" />
+    <path d="M20 80 L260 80 L260 92 L20 92 Z" fill="#a67969" />
+    <path d="M45 92 L45 260" stroke="#8a6f61" stroke-width="8" />
+    <path d="M235 92 L235 260" stroke="#8a6f61" stroke-width="8" />
+    <path d="M45 92 L235 92" stroke="#8a6f61" stroke-width="8" />
+    <path d="M120 90 C120 70 140 60 150 80 C160 100 140 110 130 100 Q120 90 120 90" fill="#f5d3a0" />
+    <circle cx="135" cy="96" r="18" fill="#f5d3a0" />
+    <path d="M135 114 L135 180" stroke="#2d3d4f" stroke-width="12" stroke-linecap="round" />
+    <path d="M135 180 L118 245 L126 252 L135 220 L144 252 L152 245 Z" fill="#2d3d4f" />
+    <path d="M135 140 L115 170" stroke="#2d3d4f" stroke-width="10" stroke-linecap="round" />
+    <path d="M135 140 L155 170" stroke="#2d3d4f" stroke-width="10" stroke-linecap="round" />
+    <path d="M135 120 C130 135 130 150 132 170" stroke="#d93e3e" stroke-width="8" fill="none" />
+    <path d="M135 120 C140 135 143 150 146 170" stroke="#d93e3e" stroke-width="8" fill="none" />
+    <path d="M115 180 L145 190" stroke="#d93e3e" stroke-width="6" />
+  </g>
+
+  <rect x="20" y="320" width="560" height="60" rx="14" fill="#f8fbff" />
+  <path d="M40 320 L40 380" stroke="#d0e4f0" stroke-width="4" />
+  <path d="M300 320 L300 380" stroke="#d0e4f0" stroke-width="4" />
+</svg>

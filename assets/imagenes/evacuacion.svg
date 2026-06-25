@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Señal de evacuación</title>
+  <desc id="desc">Icono de una persona evacuando hacia una salida segura con señalización.</desc>
+  <rect width="640" height="480" rx="40" ry="40" fill="#e5f4ff" />
+  <rect x="40" y="40" width="560" height="400" rx="32" ry="32" fill="#ffffff" stroke="#1f6f99" stroke-width="12" />
+  <path d="M170 320 L250 240 L250 280 L340 190 L340 310 L290 360 L190 260" fill="#1f6f99" opacity="0.18" />
+  <circle cx="220" cy="200" r="34" fill="#1f6f99" />
+  <path d="M280 260 L280 160 L320 160 L320 260" fill="#1f6f99" />
+  <path d="M330 260 L420 260 L420 200 L460 240 L420 280 L420 260 L330 260 Z" fill="#1f6f99" />
+  <path d="M460 180 L560 180 L560 300 L460 300 Z" fill="#1f6f99" opacity="0.08" />
+  <rect x="480" y="220" width="28" height="70" rx="10" ry="10" fill="#1f6f99" />
+  <rect x="512" y="220" width="28" height="70" rx="10" ry="10" fill="#1f6f99" />
+  <text x="320" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#1f6f99">Evacuación segura</text>
+</svg>
